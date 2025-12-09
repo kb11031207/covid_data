@@ -1,0 +1,363 @@
+{
+  "version": "1.0",
+  "workspaceId": "d:\\Principia_Fall_2025\\Proff_software_dev\\covid_data",
+  "files": {
+    "ETL_ARCHITECTURE.md": {
+      "humanLines": 0,
+      "aiLines": 804,
+      "humanChars": 0,
+      "aiChars": 11730,
+      "history": [
+        {
+          "timestamp": 1764541512721,
+          "fileName": "ETL_ARCHITECTURE.md",
+          "type": "human",
+          "linesAdded": 0,
+          "charsAdded": 0,
+          "linesDeleted": 394,
+          "charsDeleted": 11193,
+          "operation": "delete"
+        },
+        {
+          "timestamp": 1764541512765,
+          "fileName": "ETL_ARCHITECTURE.md",
+          "type": "ai",
+          "linesAdded": 403,
+          "charsAdded": 11580,
+          "linesDeleted": 0,
+          "charsDeleted": 0,
+          "operation": "add"
+        },
+        {
+          "timestamp": 1764541512770,
+          "fileName": "ETL_ARCHITECTURE.md",
+          "type": "human",
+          "linesAdded": 0,
+          "charsAdded": 0,
+          "linesDeleted": 3,
+          "charsDeleted": 4,
+          "operation": "delete"
+        },
+        {
+          "timestamp": 1764541516187,
+          "fileName": "ETL_ARCHITECTURE.md",
+          "type": "human",
+          "linesAdded": 0,
+          "charsAdded": 0,
+          "linesDeleted": 401,
+          "charsDeleted": 11576,
+          "operation": "delete"
+        },
+        {
+          "timestamp": 1764541516252,
+          "fileName": "ETL_ARCHITECTURE.md",
+          "type": "ai",
+          "linesAdded": 407,
+          "charsAdded": 11734,
+          "linesDeleted": 0,
+          "charsDeleted": 0,
+          "operation": "add"
+        },
+        {
+          "timestamp": 1764541516255,
+          "fileName": "ETL_ARCHITECTURE.md",
+          "type": "human",
+          "linesAdded": 0,
+          "charsAdded": 0,
+          "linesDeleted": 3,
+          "charsDeleted": 4,
+          "operation": "delete"
+        }
+      ]
+    },
+    "ConsoleApp1/Extract/CsvExtractor.cs": {
+      "humanLines": 0,
+      "aiLines": 0,
+      "humanChars": 0,
+      "aiChars": 0,
+      "history": []
+    },
+    "ConsoleApp1/Program.cs": {
+      "humanLines": 0,
+      "aiLines": 118,
+      "humanChars": 0,
+      "aiChars": 4340,
+      "history": [
+        {
+          "timestamp": 1764543448713,
+          "fileName": "ConsoleApp1/Program.cs",
+          "type": "ai",
+          "linesAdded": 2,
+          "charsAdded": 100,
+          "linesDeleted": 54,
+          "charsDeleted": 1828,
+          "operation": "modify"
+        },
+        {
+          "timestamp": 1764543448762,
+          "fileName": "ConsoleApp1/Program.cs",
+          "type": "ai",
+          "linesAdded": 90,
+          "charsAdded": 3174,
+          "linesDeleted": 2,
+          "charsDeleted": 100,
+          "operation": "modify"
+        },
+        {
+          "timestamp": 1764543542095,
+          "fileName": "ConsoleApp1/Program.cs",
+          "type": "ai",
+          "linesAdded": 2,
+          "charsAdded": 100,
+          "linesDeleted": 90,
+          "charsDeleted": 3174,
+          "operation": "modify"
+        },
+        {
+          "timestamp": 1764543542194,
+          "fileName": "ConsoleApp1/Program.cs",
+          "type": "ai",
+          "linesAdded": 114,
+          "charsAdded": 4091,
+          "linesDeleted": 2,
+          "charsDeleted": 100,
+          "operation": "modify"
+        },
+        {
+          "timestamp": 1764543627523,
+          "fileName": "ConsoleApp1/Program.cs",
+          "type": "ai",
+          "linesAdded": 2,
+          "charsAdded": 100,
+          "linesDeleted": 114,
+          "charsDeleted": 4091,
+          "operation": "modify"
+        },
+        {
+          "timestamp": 1764543627562,
+          "fileName": "ConsoleApp1/Program.cs",
+          "type": "ai",
+          "linesAdded": 117,
+          "charsAdded": 4243,
+          "linesDeleted": 2,
+          "charsDeleted": 100,
+          "operation": "modify"
+        },
+        {
+          "timestamp": 1764543637060,
+          "fileName": "ConsoleApp1/Program.cs",
+          "type": "ai",
+          "linesAdded": 2,
+          "charsAdded": 100,
+          "linesDeleted": 117,
+          "charsDeleted": 4243,
+          "operation": "modify"
+        },
+        {
+          "timestamp": 1764543637121,
+          "fileName": "ConsoleApp1/Program.cs",
+          "type": "ai",
+          "linesAdded": 118,
+          "charsAdded": 4340,
+          "linesDeleted": 2,
+          "charsDeleted": 100,
+          "operation": "modify"
+        }
+      ]
+    },
+    "ConsoleApp1/Transform/DataCleaner.cs": {
+      "humanLines": 0,
+      "aiLines": 0,
+      "humanChars": 0,
+      "aiChars": 0,
+      "history": []
+    },
+    "ConsoleApp1/Load/create_database.sql": {
+      "humanLines": 1,
+      "aiLines": 0,
+      "humanChars": 1,
+      "aiChars": 0,
+      "history": [
+        {
+          "timestamp": 1764544079032,
+          "fileName": "ConsoleApp1/Load/create_database.sql",
+          "type": "human",
+          "linesAdded": 1,
+          "charsAdded": 1,
+          "linesDeleted": 77,
+          "charsDeleted": 2577,
+          "operation": "modify"
+        }
+      ]
+    }
+  },
+  "globalHistory": [
+    {
+      "timestamp": 1764541512721,
+      "fileName": "ETL_ARCHITECTURE.md",
+      "type": "human",
+      "linesAdded": 0,
+      "charsAdded": 0,
+      "linesDeleted": 394,
+      "charsDeleted": 11193,
+      "operation": "delete"
+    },
+    {
+      "timestamp": 1764541512765,
+      "fileName": "ETL_ARCHITECTURE.md",
+      "type": "ai",
+      "linesAdded": 403,
+      "charsAdded": 11580,
+      "linesDeleted": 0,
+      "charsDeleted": 0,
+      "operation": "add"
+    },
+    {
+      "timestamp": 1764541512770,
+      "fileName": "ETL_ARCHITECTURE.md",
+      "type": "human",
+      "linesAdded": 0,
+      "charsAdded": 0,
+      "linesDeleted": 3,
+      "charsDeleted": 4,
+      "operation": "delete"
+    },
+    {
+      "timestamp": 1764541516187,
+      "fileName": "ETL_ARCHITECTURE.md",
+      "type": "human",
+      "linesAdded": 0,
+      "charsAdded": 0,
+      "linesDeleted": 401,
+      "charsDeleted": 11576,
+      "operation": "delete"
+    },
+    {
+      "timestamp": 1764541516252,
+      "fileName": "ETL_ARCHITECTURE.md",
+      "type": "ai",
+      "linesAdded": 407,
+      "charsAdded": 11734,
+      "linesDeleted": 0,
+      "charsDeleted": 0,
+      "operation": "add"
+    },
+    {
+      "timestamp": 1764541516255,
+      "fileName": "ETL_ARCHITECTURE.md",
+      "type": "human",
+      "linesAdded": 0,
+      "charsAdded": 0,
+      "linesDeleted": 3,
+      "charsDeleted": 4,
+      "operation": "delete"
+    },
+    {
+      "timestamp": 1764543448713,
+      "fileName": "ConsoleApp1/Program.cs",
+      "type": "ai",
+      "linesAdded": 2,
+      "charsAdded": 100,
+      "linesDeleted": 54,
+      "charsDeleted": 1828,
+      "operation": "modify"
+    },
+    {
+      "timestamp": 1764543448762,
+      "fileName": "ConsoleApp1/Program.cs",
+      "type": "ai",
+      "linesAdded": 90,
+      "charsAdded": 3174,
+      "linesDeleted": 2,
+      "charsDeleted": 100,
+      "operation": "modify"
+    },
+    {
+      "timestamp": 1764543542095,
+      "fileName": "ConsoleApp1/Program.cs",
+      "type": "ai",
+      "linesAdded": 2,
+      "charsAdded": 100,
+      "linesDeleted": 90,
+      "charsDeleted": 3174,
+      "operation": "modify"
+    },
+    {
+      "timestamp": 1764543542194,
+      "fileName": "ConsoleApp1/Program.cs",
+      "type": "ai",
+      "linesAdded": 114,
+      "charsAdded": 4091,
+      "linesDeleted": 2,
+      "charsDeleted": 100,
+      "operation": "modify"
+    },
+    {
+      "timestamp": 1764543627523,
+      "fileName": "ConsoleApp1/Program.cs",
+      "type": "ai",
+      "linesAdded": 2,
+      "charsAdded": 100,
+      "linesDeleted": 114,
+      "charsDeleted": 4091,
+      "operation": "modify"
+    },
+    {
+      "timestamp": 1764543627562,
+      "fileName": "ConsoleApp1/Program.cs",
+      "type": "ai",
+      "linesAdded": 117,
+      "charsAdded": 4243,
+      "linesDeleted": 2,
+      "charsDeleted": 100,
+      "operation": "modify"
+    },
+    {
+      "timestamp": 1764543637060,
+      "fileName": "ConsoleApp1/Program.cs",
+      "type": "ai",
+      "linesAdded": 2,
+      "charsAdded": 100,
+      "linesDeleted": 117,
+      "charsDeleted": 4243,
+      "operation": "modify"
+    },
+    {
+      "timestamp": 1764543637121,
+      "fileName": "ConsoleApp1/Program.cs",
+      "type": "ai",
+      "linesAdded": 118,
+      "charsAdded": 4340,
+      "linesDeleted": 2,
+      "charsDeleted": 100,
+      "operation": "modify"
+    },
+    {
+      "timestamp": 1764544079032,
+      "fileName": "ConsoleApp1/Load/create_database.sql",
+      "type": "human",
+      "linesAdded": 1,
+      "charsAdded": 1,
+      "linesDeleted": 77,
+      "charsDeleted": 2577,
+      "operation": "modify"
+    }
+  ],
+  "sessionStats": {
+    "totalHumanLines": 1,
+    "totalAiLines": 922,
+    "totalHumanChars": 1,
+    "totalAiChars": 16070
+  },
+  "dailyStats": [
+    {
+      "date": "2025-11-30",
+      "humanLines": 1,
+      "aiLines": 1257,
+      "humanChars": 1,
+      "aiChars": 39562,
+      "events": 15
+    }
+  ],
+  "lastUpdated": 1764544079034
+}
