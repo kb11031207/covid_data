@@ -4,7 +4,7 @@ namespace ConsoleApp1.Load;
 /// Interface for loading data into a target system (database, file, API, etc.)
 /// Supports async operations for better performance with I/O operations
 /// </summary>
-/// <typeparam name="T">The type of records to load (e.g., GamingDataRecord)</typeparam>
+/// <typeparam name="T">The typeas of records to load (e.g., GamingDataRecord)</typeparam>
 public interface ILoader<T>
 {
     /// <summary>
